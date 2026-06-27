@@ -120,19 +120,15 @@ Development Tools
 
 ---
 
-## Screenshots
 
 ### Home Dashboard
 
-(Add Screenshot)
 
 ### Investigation Center
 
-(Add Screenshot)
 
 ### Investigation Report
 
-(Add Screenshot)
 
 ---
 
